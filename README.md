@@ -5,8 +5,8 @@
 
 **Modern, responsive frontend for the StoreFlow store management platform**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+
 [![GitHub issues](https://img.shields.io/github/issues/SENODROOM/StoreFlow-Frontend)](https://github.com/SENODROOM/StoreFlow-Frontend/issues)
 [![React](https://img.shields.io/badge/React-18+-blue.svg)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue.svg)](https://www.typescriptlang.org/)
@@ -16,6 +16,18 @@
 </div>
 
 ---
+
+## Quick start for this checkout
+
+From the directory containing [package.json](package.json), run `npm ci` followed by `npm start`. This checkout uses React Scripts. Set `REACT_APP_API_URL` before starting the development server to override the local API default of `http://localhost:5000`. Restart after changing the value.
+
+| Task | Files to inspect |
+| --- | --- |
+| Verify API configuration | [Endpoint settings](src/config.js) |
+| Follow login and access checks | [Auth context](src/context/AuthContext.js) and [private route](src/components/PrivateRoute.js) |
+| Trace an order | [Order form](src/components/OrderForm.js) and [purchase history](src/components/PurchasedProducts.js) |
+
+Run `npm run build` to check the production bundle. Testing login and purchases also requires a reachable backend.
 
 ## 📖 Table of Contents
 
