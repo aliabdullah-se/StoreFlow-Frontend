@@ -36,3 +36,27 @@ Thumbs.db
 
 # Misc
 .cache
+
+# Local executables and desktop files
+*.[eE][xX][eE]
+[Dd]esktop.ini
+*.lnk
+
+# Editor state and temporary files
+*.tmp
+*.bak
+.idea/workspace.xml
+.vs/
+*.suo
+*.user
+
+# Local dependencies, configuration and builds
+.env.*
+!.env.example
+!.env.*.example
+*.local
+.vercel/
+/dist/
+/build/
+coverage/
+.cache/
